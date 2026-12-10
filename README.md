@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="O-Crawler — Indonesian Legal Document Ingestion Engine" width="100%" />
+  <img src="assets/banner.webp" alt="O-Crawler — Indonesian Legal Document Ingestion Engine" width="100%" />
 </p>
 
 <p align="center">
