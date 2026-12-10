@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="assets/banner.png" alt="O-Crawler — Indonesian Legal Document Ingestion Engine" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-0F1916?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+" />
+  <img src="https://img.shields.io/badge/Domain-LegalTech%20Indonesia-B89B5E?style=flat-square" alt="Domain: LegalTech Indonesia" />
+  <img src="https://img.shields.io/github/license/aryarifki/O-Crawler?style=flat-square" alt="License" />
+</p>
+
 # 🦅 O-Crawler
 
 > **High-Speed Legal Ingestion Engine, Court Scraper & Modern SaaS GUI**  
