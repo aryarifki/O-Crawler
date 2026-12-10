@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/github/license/aryarifki/O-Crawler?style=flat-square" alt="License" />
 </p>
 
-# 🦅 O-Crawler
+# O-Crawler
 
 > **High-Speed Legal Ingestion Engine, Court Scraper & Modern SaaS GUI**  
 > Unduh, ekstrak, dan indeks regulasi serta putusan pengadilan Indonesia dengan kecepatan tinggi, anti-WAF bypass, dan antarmuka SaaS modern.
@@ -24,7 +24,20 @@
 
 ---
 
-## 📖 Tentang O-Crawler
+## Table of Contents
+
+- [Tentang O-Crawler](#tentang-o-crawler)
+- [Fitur Utama](#fitur-utama)
+- [Arsitektur Sistem](#arsitektur-sistem)
+- [Struktur Direktori](#struktur-direktori)
+- [Prasyarat & Instalasi](#prasyarat--instalasi)
+- [Panduan Penggunaan Lengkap](#panduan-penggunaan-lengkap)
+- [Pengelolaan Daemon Systemd & Cloudflare Tunnel](#pengelolaan-daemon-systemd--cloudflare-tunnel)
+- [Dokumentasi REST API & WebSocket](#dokumentasi-rest-api--websocket)
+- [FAQ & Troubleshooting](#faq--troubleshooting)
+- [Lisensi & Kontribusi](#lisensi--kontribusi)
+
+## Tentang O-Crawler
 
 **O-Crawler** adalah platform crawling, ekstraksi hierarkis, dan pipeline *data ingestion* dokumen hukum Indonesia yang komprehensif. Didesain untuk kebutuhan riset hukum, sistem AI kecerdasan hukum (**OWLEXIA Intelligence**), serta analisis kepatuhan regulasi secara real-time.
 
@@ -37,7 +50,7 @@ O-Crawler bertransformasi dari skrip CLI biasa menjadi sebuah **Aplikasi Web GUI
 
 ---
 
-## 🌟 Fitur Utama
+## Fitur Utama
 
 - 🖥️ **Modern SaaS GUI & Dashboard**:
   - Tampilan elegan bertema gelap (*Hallmark Design System*) yang bersih, responsif, dan bebas distorsi.
@@ -73,7 +86,7 @@ O-Crawler bertransformasi dari skrip CLI biasa menjadi sebuah **Aplikasi Web GUI
 
 ---
 
-## 🏗️ Arsitektur Sistem
+## Arsitektur Sistem
 
 ```mermaid
 flowchart TD
@@ -127,7 +140,7 @@ flowchart TD
 
 ---
 
-## 📁 Struktur Direktori
+## Struktur Direktori
 
 ```text
 O-Crawler/
@@ -156,7 +169,7 @@ O-Crawler/
 
 ---
 
-## 🛠️ Prasyarat & Instalasi
+## Prasyarat & Instalasi
 
 ### 1. Kebutuhan Sistem
 - **Sistem Operasi**: Linux (Ubuntu/Debian, CentOS/AlmaLinux, Arch) atau macOS / Windows (WSL2).
@@ -199,7 +212,7 @@ R2_PUBLIC_URL=https://pub-xxxxxx.r2.dev
 
 ---
 
-## 🚀 Panduan Penggunaan Lengkap
+## Panduan Penggunaan Lengkap
 
 ### Metode 1: Menggunakan Modern SaaS GUI (Direkomendasikan)
 
@@ -221,7 +234,7 @@ Buka peramban (browser) Anda dan akses:
 
 ---
 
-### 🖥️ Langkah Demi Langkah Menjalankan Crawling di Dashboard GUI
+### Langkah Demi Langkah Menjalankan Crawling di Dashboard GUI
 
 #### Langkah 1: Memilih Sumber Data Hukum
 Pada panel kontrol **Crawl Configuration**:
@@ -257,7 +270,7 @@ Pilihan kategori akan menyesuaikan secara dinamis sesuai sumber yang dipilih:
 
 ---
 
-### 🔍 Menggunakan Data Explorer & Manajemen Hasil Crawl
+### Menggunakan Data Explorer & Manajemen Hasil Crawl
 
 Masuk ke bagian **Data Explorer** di bawah dashboard:
 
@@ -315,7 +328,7 @@ asyncio.run(engine.start_crawl({
 
 ---
 
-## ⚙️ Pengelolaan Daemon Systemd & Cloudflare Tunnel
+## Pengelolaan Daemon Systemd & Cloudflare Tunnel
 
 Aplikasi O-Crawler telah dikonfigurasi sebagai layanan sistem Linux (*systemd daemon*):
 
@@ -344,7 +357,7 @@ sudo systemctl status cloudflared
 
 ---
 
-## 📡 Dokumentasi REST API & WebSocket
+## Dokumentasi REST API & WebSocket
 
 | Metode | Endpoint | Deskripsi |
 | :--- | :--- | :--- |
@@ -362,7 +375,7 @@ sudo systemctl status cloudflared
 
 ---
 
-## ❓ FAQ & Troubleshooting
+## FAQ & Troubleshooting
 
 ### Q1: Mengapa saat mengunduh berkas PDF muncul pesan 404 / File Not Found?
 > **Penanganan**: Pastikan endpoint diarahkan ke `/pdf_downloads/{filename}`. Server O-Crawler sudah dilengkapi *path aliasing* otomatis untuk menangani rute lama (`/root/O-Crawler/pdf_downloads/...`) agar tetap dapat dibuka secara transparan di browser.
@@ -378,7 +391,11 @@ sudo systemctl status cloudflared
 
 ---
 
-## 📜 Lisensi & Kontribusi
+## Lisensi & Kontribusi
 
 Proyek ini dilisensikan di bawah lisensi terbuka [ISC License](LICENSE).  
 Dirancang dan dikembangkan sebagai pilar data cerdas bagi ekosistem **OWLEXIA Legal AI Intelligence**.
+
+---
+
+<p align="center">Maintained by <a href="https://github.com/aryarifki">Arya Rifki</a> · <a href="https://avenia.my.id">avenia.my.id</a></p>
